@@ -11,6 +11,13 @@ export default {
 
     theme: {
         extend: {
+            keyframes: {
+                loading: {
+                    '0%': { transform: 'translateX(-110%)' },
+                    '50%': { transform: 'translateX(210%)' },
+                    '100%': { transform: 'translateX(350%)' },
+                },
+            },
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
